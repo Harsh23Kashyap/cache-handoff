@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore an actual native Merlin cache experiment: retaining state versus rebuilding after a capacity change."
+    />
+    <title>Cache Handoff — what should survive a budget change?</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#desk">Skip to experiment desk</a>
+    <header>
+      <a class="brand" href="#">Cache Handoff</a>
+      <nav aria-label="Main">
+        <a href="#desk">Explore</a><a href="#study">Evidence</a
+        ><button id="theme">Dark view</button>
+      </nav>
+    </header>
+    <main>
+      <section class="intro">
+        <p class="eyebrow">An elastic-capacity experiment with Merlin</p>
+        <h1>A new cache budget.<br />Keep the history?</h1>
+        <p class="lede">
+          Keeping a cache warm helped in 32 traces. It hurt in 15. Follow the
+          actual requests to see what survived a capacity change—and what became
+          a liability.
+        </p>
+        <div class="opening">
+          <a class="action" href="#desk">Inspect a handoff</a>
+          <p>
+            48 authored traces · 589,824 native events<br /><span class="quiet"
+              >One tie. A bounded adapter study, with no throughput claim.</span
+            >
+          </p>
+        </div>
+      </section>
+      <section aria-label="Study outcome" class="overview">
+        <div><strong>32</strong><span>retention wins</span></div>
+        <div><strong>15</strong><span>cold reset wins</span></div>
+        <div>
+          <strong>1,675</strong><span>fewer misses overall with retention</span>
+        </div>
+      </section>
+      <section id="desk" tabindex="-1">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Experiment desk</p>
+            <h2>Watch the handoff, request by request.</h2>
+          </div>
+          <button id="export" disabled>Download snapshot</button>
+        </div>
+        <p id="status" role="status">Loading checked native events…</p>
+        <button id="retry" hidden>Retry evidence</button
+        ><label>Trace<select id="trace" disabled></select></label>
+        <div id="workspace" hidden>
+          <div class="trace-heading">
+            <h3 id="trace-title"></h3>
+            <p id="result"></p>
+          </div>
+          <div class="plot-panel">
+            <h3>Misses after the capacity change</h3>
+            <div
+              class="chart-scroll"
+              tabindex="0"
+              role="region"
+              aria-label="Scrollable cumulative miss chart"
+            >
+              <svg
+                id="plot"
+                viewBox="0 0 900 300"
+                role="img"
+                aria-label="Cumulative post-transition cache misses for retained Merlin, cold reset and LRU"
+              ></svg>
+            </div>
+            <div class="legend">
+              <span class="retained">Retain Merlin</span
+              ><span class="reset">Cold reset Merlin</span
+              ><span class="lru">LRU control</span>
+            </div>
+            <p class="quiet">
+              All three arms see the same requests. Lower lines mean fewer
+              misses. The vertical cursor follows the selected request.
+            </p>
+          </div>
+          <div class="inspector">
+            <div class="scrub">
+              <label
+                >Post-change request <output id="step-label"></output
+                ><input
+                  id="step"
+                  aria-label="Post-change request index"
+                  type="range"
+                  min="0"
+                  max="2047"
+                  value="0"
+              /></label>
+              <div class="row">
+                <button id="previous">Previous request</button
+                ><button id="next">Next request</button
+                ><button id="start">Back to handoff</button>
+              </div>
+              <p id="request-note"></p>
+            </div>
+            <fieldset>
+              <legend>Inspect a policy</legend>
+              <button id="retain">Retain Merlin</button
+              ><button id="reset">Cold reset Merlin</button
+              ><button id="lru">LRU control</button>
+            </fieldset>
+            <div class="occupancy">
+              <h3 id="policy-title"></h3>
+              <p id="hit"></p>
+              <div id="queues"></div>
+              <p id="queue-note" class="quiet"></p>
+            </div>
+          </div>
+          <details>
+            <summary>Compare every trace, including losses</summary>
+            <p>
+              Select a trace below. Negative numbers mean retention saved
+              misses; positive numbers mean cold reset did better.
+            </p>
+            <div id="all-traces"></div>
+          </details>
+        </div>
+      </section>
+      <section id="study">
+        <h2>What changed, and what did not</h2>
+        <p class="measure">
+          The experiment adds a capacity-change adapter around the current
+          native Merlin port. It compares preserving state with rebuilding an
+          empty cache. It does not replace Merlin’s eviction algorithm or
+          reproduce the paper’s large-scale evaluation.
+        </p>
+        <details>
+          <summary>Paper and experimental extension</summary>
+          <p>
+            <a
+              href="https://www.usenix.org/conference/osdi26/presentation/li-liujia"
+              >Merlin: An Efficient Adaptive Cache Eviction Algorithm via
+              Fine-Grained Characterization</a
+            >
+            (OSDI 2026), by Li, Guo, Fan, Wu, Wang, Zhang, Tamir, Wang, Luo and
+            Zhou, identifies changing memory budgets as future work in section
+            6.2.
+          </p>
+          <p>
+            The adapter recomputes all queue budgets, evicts data to fit,
+            demotes excess core entries, trims ghost history and refreshes the
+            guard. Both Merlin arms reserve the same sketch for the larger
+            capacity. This extra metadata lies outside the data budget. The code
+            is a pinned current port, not an established exact paper artifact.
+          </p>
+        </details>
+        <details>
+          <summary>Inputs and what the numbers mean</summary>
+          <p>
+            48 authored traces combine two starting capacities, shrinking or
+            growing, three phase patterns and four seeds. Every trace has 4,096
+            unit-size requests. Capacity changes before request 2,048. The hot
+            set stays the same, is replaced, or is interrupted by a 512-request
+            scan burst.
+          </p>
+          <p>
+            Retention wins on 32 traces, ties on one and loses on 15. Across
+            98,304 post-change requests per arm, it records 25,427 misses; cold
+            reset records 27,102; LRU records 32,145. These are finite authored
+            outcomes. No population, latency, multicore, flash,
+            production-memory or real-trace improvement is established.
+          </p>
+        </details>
+        <details>
+          <summary>Reproduction and verification</summary>
+          <p>
+            The protocol and complete traces were committed before scoring.
+            Independent checks cover all 589,824 recorded events and separately
+            reimplement 196,608 LRU requests. They check trace identity, hit
+            lookups, capacity, queue accounting and totals; they do not
+            independently reimplement Merlin. A fresh native run reproduced all
+            290 output files byte for byte.
+          </p>
+          <p>
+            <a href="https://github.com/Harsh23Kashyap/cache-handoff"
+              >Code, protocol, source pins and raw results</a
+            >. Files are checked against their index hashes before the desk is
+            enabled. Downloads contain the selected native snapshot and the
+            study limits.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      <p>Harsh Kashyap · A bounded native cache study</p>
+      <a href="https://github.com/Harsh23Kashyap/cache-handoff"
+        >Repository and evidence</a
+      >
+    </footer>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
