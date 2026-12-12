@@ -1,0 +1,17 @@
+{
+  "url": "https://web.cs.ucla.edu/~tamir/papers/osdi26.pdf",
+  "sha256": "0a2babc7ba36d3c0c19d5620e7415a8176157fb6ab8b3fb012e84df4564a3da5",
+  "full_reading": "complete: all17pages/1316layoutlines, references1\u201378",
+  "reading_ranges": [
+    "1\u2013150",
+    "151\u2013300",
+    "301\u2013450",
+    "451\u2013600",
+    "601\u2013750",
+    "751\u2013900",
+    "901\u20131050",
+    "1051\u20131180",
+    "1181\u20131316"
+  ],
+  "figure_visual_audit": "pending; captions/pseudocode/text read"
+}
