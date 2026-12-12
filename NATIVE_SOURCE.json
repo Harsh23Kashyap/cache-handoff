@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/1a1a11a/libCacheSim",
+  "pin": "9fb64effd98517b3939f64b1da806be0ade518fa",
+  "merlin_file": "libCacheSim/cache/eviction/cpp/merlin.cpp",
+  "sha256": "a5ee76b04318bb3f023751f151bf6b277e4073b36a9c240c2a084238d50d57be",
+  "provenance": "Current port; header attributes TELOS-syslab/MerlinOSDI26AE commit10907044ef8ed5360787b1e9a29aebf99c289826, not exact artifact reproduction",
+  "upstream_tracked_diff": "",
+  "native_binary_sha256": "589254e8c4bf95b63ce611de8c94a32810ed2f71e38af08fde8b62ca2416a5fb",
+  "build": "macOS arm64, Apple C++17, CMake, GLib2.88.3; Homebrew argp-standalone1.5.0 installed after first configure missing-argp failure. No upstream code edits.",
+  "first_configure_failure_sha256": "d3a0daa50f17623e7676ed4c956e36e5b799fd57a29533469f67200b57f1a4e7"
+}

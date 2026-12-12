@@ -1,0 +1,2738 @@
+[
+  {
+    "id": 1,
+    "initial": 64,
+    "final": 32,
+    "direction": "shrink",
+    "family": "stable",
+    "seed": 640000,
+    "file": "traces/001.txt",
+    "sha256": "8da67badbafd316167e214c23babfc858425d8cd7d6891b918df99542c646447",
+    "arms": {
+      "retain": {
+        "file": "001-retain.csv",
+        "pre_misses": 365,
+        "post_misses": 450,
+        "bins": [
+          43,
+          62,
+          54,
+          58,
+          60,
+          63,
+          57,
+          53
+        ]
+      },
+      "reset": {
+        "file": "001-reset.csv",
+        "pre_misses": 365,
+        "post_misses": 472,
+        "bins": [
+          72,
+          59,
+          53,
+          55,
+          59,
+          65,
+          59,
+          50
+        ]
+      },
+      "lru": {
+        "file": "001-lru.csv",
+        "pre_misses": 368,
+        "post_misses": 761,
+        "bins": [
+          80,
+          105,
+          96,
+          94,
+          96,
+          106,
+          93,
+          91
+        ]
+      }
+    }
+  },
+  {
+    "id": 2,
+    "initial": 64,
+    "final": 32,
+    "direction": "shrink",
+    "family": "stable",
+    "seed": 640001,
+    "file": "traces/002.txt",
+    "sha256": "60632838caefa9db25ffeb52945c95049b8d010522d8a2c28cfa6896bf380439",
+    "arms": {
+      "retain": {
+        "file": "002-retain.csv",
+        "pre_misses": 350,
+        "post_misses": 428,
+        "bins": [
+          49,
+          59,
+          59,
+          59,
+          49,
+          41,
+          59,
+          53
+        ]
+      },
+      "reset": {
+        "file": "002-reset.csv",
+        "pre_misses": 350,
+        "post_misses": 461,
+        "bins": [
+          81,
+          53,
+          56,
+          60,
+          50,
+          42,
+          63,
+          56
+        ]
+      },
+      "lru": {
+        "file": "002-lru.csv",
+        "pre_misses": 358,
+        "post_misses": 708,
+        "bins": [
+          82,
+          97,
+          81,
+          103,
+          83,
+          78,
+          93,
+          91
+        ]
+      }
+    }
+  },
+  {
+    "id": 3,
+    "initial": 64,
+    "final": 32,
+    "direction": "shrink",
+    "family": "stable",
+    "seed": 640002,
+    "file": "traces/003.txt",
+    "sha256": "6aa5355fe6ce0c1f77c6578cbba58dbdb63b979ab3d8763b911ab605e79cf760",
+    "arms": {
+      "retain": {
+        "file": "003-retain.csv",
+        "pre_misses": 344,
+        "post_misses": 403,
+        "bins": [
+          51,
+          55,
+          39,
+          56,
+          55,
+          51,
+          53,
+          43
+        ]
+      },
+      "reset": {
+        "file": "003-reset.csv",
+        "pre_misses": 344,
+        "post_misses": 454,
+        "bins": [
+          87,
+          55,
+          43,
+          59,
+          57,
+          49,
+          59,
+          45
+        ]
+      },
+      "lru": {
+        "file": "003-lru.csv",
+        "pre_misses": 351,
+        "post_misses": 713,
+        "bins": [
+          86,
+          98,
+          75,
+          93,
+          94,
+          84,
+          97,
+          86
+        ]
+      }
+    }
+  },
+  {
+    "id": 4,
+    "initial": 64,
+    "final": 32,
+    "direction": "shrink",
+    "family": "stable",
+    "seed": 640003,
+    "file": "traces/004.txt",
+    "sha256": "f5b60c26c3f997a8ae87c81d8c435ebc86fb7e6750bd1642051a1fa612866031",
+    "arms": {
+      "retain": {
+        "file": "004-retain.csv",
+        "pre_misses": 346,
+        "post_misses": 429,
+        "bins": [
+          56,
+          45,
+          42,
+          48,
+          60,
+          57,
+          59,
+          62
+        ]
+      },
+      "reset": {
+        "file": "004-reset.csv",
+        "pre_misses": 346,
+        "post_misses": 459,
+        "bins": [
+          87,
+          47,
+          43,
+          43,
+          59,
+          56,
+          62,
+          62
+        ]
+      },
+      "lru": {
+        "file": "004-lru.csv",
+        "pre_misses": 353,
+        "post_misses": 707,
+        "bins": [
+          92,
+          78,
+          77,
+          65,
+          102,
+          93,
+          92,
+          108
+        ]
+      }
+    }
+  },
+  {
+    "id": 5,
+    "initial": 64,
+    "final": 32,
+    "direction": "shrink",
+    "family": "replace-hotset",
+    "seed": 640100,
+    "file": "traces/005.txt",
+    "sha256": "e131b61a4d7128f88a88a39a74ae639af7c844c5c4e350a2ce97cc93f0928156",
+    "arms": {
+      "retain": {
+        "file": "005-retain.csv",
+        "pre_misses": 327,
+        "post_misses": 484,
+        "bins": [
+          103,
+          49,
+          53,
+          49,
+          53,
+          65,
+          58,
+          54
+        ]
+      },
+      "reset": {
+        "file": "005-reset.csv",
+        "pre_misses": 327,
+        "post_misses": 458,
+        "bins": [
+          83,
+          52,
+          52,
+          48,
+          50,
+          63,
+          54,
+          56
+        ]
+      },
+      "lru": {
+        "file": "005-lru.csv",
+        "pre_misses": 330,
+        "post_misses": 754,
+        "bins": [
+          110,
+          82,
+          83,
+          80,
+          94,
+          114,
+          98,
+          93
+        ]
+      }
+    }
+  },
+  {
+    "id": 6,
+    "initial": 64,
+    "final": 32,
+    "direction": "shrink",
+    "family": "replace-hotset",
+    "seed": 640101,
+    "file": "traces/006.txt",
+    "sha256": "6f00853b0e7fce0ba55befd0bdb8ab7ede609357ced964f0c2dc04f6ff263265",
+    "arms": {
+      "retain": {
+        "file": "006-retain.csv",
+        "pre_misses": 306,
+        "post_misses": 490,
+        "bins": [
+          104,
+          54,
+          61,
+          47,
+          51,
+          63,
+          61,
+          49
+        ]
+      },
+      "reset": {
+        "file": "006-reset.csv",
+        "pre_misses": 306,
+        "post_misses": 471,
+        "bins": [
+          86,
+          51,
+          65,
+          47,
+          52,
+          69,
+          54,
+          47
+        ]
+      },
+      "lru": {
+        "file": "006-lru.csv",
+        "pre_misses": 309,
+        "post_misses": 769,
+        "bins": [
+          109,
+          91,
+          93,
+          86,
+          86,
+          117,
+          104,
+          83
+        ]
+      }
+    }
+  },
+  {
+    "id": 7,
+    "initial": 64,
+    "final": 32,
+    "direction": "shrink",
+    "family": "replace-hotset",
+    "seed": 640102,
+    "file": "traces/007.txt",
+    "sha256": "7357a2d944f03282b5aa37ba7e45e285aec33453c87fd8f3b45739077535a21b",
+    "arms": {
+      "retain": {
+        "file": "007-retain.csv",
+        "pre_misses": 348,
+        "post_misses": 491,
+        "bins": [
+          94,
+          57,
+          59,
+          57,
+          54,
+          60,
+          49,
+          61
+        ]
+      },
+      "reset": {
+        "file": "007-reset.csv",
+        "pre_misses": 348,
+        "post_misses": 485,
+        "bins": [
+          82,
+          56,
+          57,
+          60,
+          58,
+          56,
+          53,
+          63
+        ]
+      },
+      "lru": {
+        "file": "007-lru.csv",
+        "pre_misses": 355,
+        "post_misses": 780,
+        "bins": [
+          88,
+          108,
+          96,
+          111,
+          92,
+          97,
+          93,
+          95
+        ]
+      }
+    }
+  },
+  {
+    "id": 8,
+    "initial": 64,
+    "final": 32,
+    "direction": "shrink",
+    "family": "replace-hotset",
+    "seed": 640103,
+    "file": "traces/008.txt",
+    "sha256": "260cf67949d316e7959e8df2b4808701f56ff5e9d8413b04494fbdef298aeeda",
+    "arms": {
+      "retain": {
+        "file": "008-retain.csv",
+        "pre_misses": 349,
+        "post_misses": 479,
+        "bins": [
+          99,
+          40,
+          50,
+          57,
+          57,
+          61,
+          61,
+          54
+        ]
+      },
+      "reset": {
+        "file": "008-reset.csv",
+        "pre_misses": 349,
+        "post_misses": 446,
+        "bins": [
+          78,
+          39,
+          55,
+          62,
+          45,
+          56,
+          57,
+          54
+        ]
+      },
+      "lru": {
+        "file": "008-lru.csv",
+        "pre_misses": 354,
+        "post_misses": 753,
+        "bins": [
+          96,
+          83,
+          96,
+          96,
+          86,
+          105,
+          95,
+          96
+        ]
+      }
+    }
+  },
+  {
+    "id": 9,
+    "initial": 64,
+    "final": 32,
+    "direction": "shrink",
+    "family": "scan-burst",
+    "seed": 640200,
+    "file": "traces/009.txt",
+    "sha256": "059e03d2453f1ed7aabd9bf78004d8d56d7582dacb914ef68810723640f78941",
+    "arms": {
+      "retain": {
+        "file": "009-retain.csv",
+        "pre_misses": 313,
+        "post_misses": 872,
+        "bins": [
+          256,
+          256,
+          56,
+          54,
+          67,
+          62,
+          60,
+          61
+        ]
+      },
+      "reset": {
+        "file": "009-reset.csv",
+        "pre_misses": 313,
+        "post_misses": 912,
+        "bins": [
+          256,
+          256,
+          102,
+          56,
+          68,
+          58,
+          61,
+          55
+        ]
+      },
+      "lru": {
+        "file": "009-lru.csv",
+        "pre_misses": 322,
+        "post_misses": 1091,
+        "bins": [
+          256,
+          256,
+          107,
+          83,
+          101,
+          95,
+          94,
+          99
+        ]
+      }
+    }
+  },
+  {
+    "id": 10,
+    "initial": 64,
+    "final": 32,
+    "direction": "shrink",
+    "family": "scan-burst",
+    "seed": 640201,
+    "file": "traces/010.txt",
+    "sha256": "d1672b8f242d83f226782cf7a7286f3f0dfc806bdba4e3e11b4facac9feea95a",
+    "arms": {
+      "retain": {
+        "file": "010-retain.csv",
+        "pre_misses": 350,
+        "post_misses": 835,
+        "bins": [
+          256,
+          256,
+          54,
+          54,
+          47,
+          48,
+          56,
+          64
+        ]
+      },
+      "reset": {
+        "file": "010-reset.csv",
+        "pre_misses": 350,
+        "post_misses": 881,
+        "bins": [
+          256,
+          256,
+          103,
+          54,
+          45,
+          51,
+          51,
+          65
+        ]
+      },
+      "lru": {
+        "file": "010-lru.csv",
+        "pre_misses": 360,
+        "post_misses": 1055,
+        "bins": [
+          256,
+          256,
+          113,
+          81,
+          77,
+          80,
+          85,
+          107
+        ]
+      }
+    }
+  },
+  {
+    "id": 11,
+    "initial": 64,
+    "final": 32,
+    "direction": "shrink",
+    "family": "scan-burst",
+    "seed": 640202,
+    "file": "traces/011.txt",
+    "sha256": "382b3b328cf192720bb377446192e8b8c9eaf1af8d5c6391a57bd1e2ebf25950",
+    "arms": {
+      "retain": {
+        "file": "011-retain.csv",
+        "pre_misses": 340,
+        "post_misses": 848,
+        "bins": [
+          256,
+          256,
+          56,
+          50,
+          60,
+          59,
+          61,
+          50
+        ]
+      },
+      "reset": {
+        "file": "011-reset.csv",
+        "pre_misses": 340,
+        "post_misses": 907,
+        "bins": [
+          256,
+          256,
+          107,
+          52,
+          60,
+          59,
+          62,
+          55
+        ]
+      },
+      "lru": {
+        "file": "011-lru.csv",
+        "pre_misses": 342,
+        "post_misses": 1115,
+        "bins": [
+          256,
+          256,
+          114,
+          84,
+          113,
+          94,
+          109,
+          89
+        ]
+      }
+    }
+  },
+  {
+    "id": 12,
+    "initial": 64,
+    "final": 32,
+    "direction": "shrink",
+    "family": "scan-burst",
+    "seed": 640203,
+    "file": "traces/012.txt",
+    "sha256": "56934859557224ce08f1416910ad59572f8bafee43628991960ba7a7deeba4f0",
+    "arms": {
+      "retain": {
+        "file": "012-retain.csv",
+        "pre_misses": 348,
+        "post_misses": 834,
+        "bins": [
+          256,
+          256,
+          63,
+          61,
+          52,
+          54,
+          49,
+          43
+        ]
+      },
+      "reset": {
+        "file": "012-reset.csv",
+        "pre_misses": 348,
+        "post_misses": 875,
+        "bins": [
+          256,
+          256,
+          108,
+          60,
+          49,
+          53,
+          50,
+          43
+        ]
+      },
+      "lru": {
+        "file": "012-lru.csv",
+        "pre_misses": 356,
+        "post_misses": 1027,
+        "bins": [
+          256,
+          256,
+          109,
+          92,
+          81,
+          87,
+          80,
+          66
+        ]
+      }
+    }
+  },
+  {
+    "id": 13,
+    "initial": 64,
+    "final": 128,
+    "direction": "grow",
+    "family": "stable",
+    "seed": 641000,
+    "file": "traces/013.txt",
+    "sha256": "17b1e6692173e22b06b87170f90d04da5e03a2114ca3bf48a52cbd28d611c488",
+    "arms": {
+      "retain": {
+        "file": "013-retain.csv",
+        "pre_misses": 342,
+        "post_misses": 319,
+        "bins": [
+          36,
+          48,
+          38,
+          44,
+          33,
+          31,
+          39,
+          50
+        ]
+      },
+      "reset": {
+        "file": "013-reset.csv",
+        "pre_misses": 342,
+        "post_misses": 351,
+        "bins": [
+          68,
+          48,
+          38,
+          44,
+          33,
+          31,
+          39,
+          50
+        ]
+      },
+      "lru": {
+        "file": "013-lru.csv",
+        "pre_misses": 352,
+        "post_misses": 319,
+        "bins": [
+          36,
+          48,
+          38,
+          44,
+          33,
+          31,
+          39,
+          50
+        ]
+      }
+    }
+  },
+  {
+    "id": 14,
+    "initial": 64,
+    "final": 128,
+    "direction": "grow",
+    "family": "stable",
+    "seed": 641001,
+    "file": "traces/014.txt",
+    "sha256": "ec09807277393765a01a14a14c8a824aed6cd1174d050f9b284008631c9c1b2f",
+    "arms": {
+      "retain": {
+        "file": "014-retain.csv",
+        "pre_misses": 339,
+        "post_misses": 319,
+        "bins": [
+          38,
+          41,
+          42,
+          43,
+          45,
+          42,
+          31,
+          37
+        ]
+      },
+      "reset": {
+        "file": "014-reset.csv",
+        "pre_misses": 339,
+        "post_misses": 351,
+        "bins": [
+          70,
+          41,
+          42,
+          43,
+          45,
+          42,
+          31,
+          37
+        ]
+      },
+      "lru": {
+        "file": "014-lru.csv",
+        "pre_misses": 343,
+        "post_misses": 319,
+        "bins": [
+          38,
+          41,
+          42,
+          43,
+          45,
+          42,
+          31,
+          37
+        ]
+      }
+    }
+  },
+  {
+    "id": 15,
+    "initial": 64,
+    "final": 128,
+    "direction": "grow",
+    "family": "stable",
+    "seed": 641002,
+    "file": "traces/015.txt",
+    "sha256": "a45a7cc83edb1b8b74732e7f1ca71f35fb04883432a75a0e6020861829f50c32",
+    "arms": {
+      "retain": {
+        "file": "015-retain.csv",
+        "pre_misses": 313,
+        "post_misses": 285,
+        "bins": [
+          35,
+          41,
+          26,
+          33,
+          38,
+          34,
+          36,
+          42
+        ]
+      },
+      "reset": {
+        "file": "015-reset.csv",
+        "pre_misses": 313,
+        "post_misses": 317,
+        "bins": [
+          67,
+          41,
+          26,
+          33,
+          38,
+          34,
+          36,
+          42
+        ]
+      },
+      "lru": {
+        "file": "015-lru.csv",
+        "pre_misses": 314,
+        "post_misses": 285,
+        "bins": [
+          35,
+          41,
+          26,
+          33,
+          38,
+          34,
+          36,
+          42
+        ]
+      }
+    }
+  },
+  {
+    "id": 16,
+    "initial": 64,
+    "final": 128,
+    "direction": "grow",
+    "family": "stable",
+    "seed": 641003,
+    "file": "traces/016.txt",
+    "sha256": "6d9d8844b9cda5c52f9a1b12dc21d7dd3f30b833047ab39753a5193e3364d780",
+    "arms": {
+      "retain": {
+        "file": "016-retain.csv",
+        "pre_misses": 302,
+        "post_misses": 289,
+        "bins": [
+          38,
+          27,
+          33,
+          40,
+          44,
+          31,
+          39,
+          37
+        ]
+      },
+      "reset": {
+        "file": "016-reset.csv",
+        "pre_misses": 302,
+        "post_misses": 321,
+        "bins": [
+          70,
+          27,
+          33,
+          40,
+          44,
+          31,
+          39,
+          37
+        ]
+      },
+      "lru": {
+        "file": "016-lru.csv",
+        "pre_misses": 306,
+        "post_misses": 289,
+        "bins": [
+          38,
+          27,
+          33,
+          40,
+          44,
+          31,
+          39,
+          37
+        ]
+      }
+    }
+  },
+  {
+    "id": 17,
+    "initial": 64,
+    "final": 128,
+    "direction": "grow",
+    "family": "replace-hotset",
+    "seed": 641100,
+    "file": "traces/017.txt",
+    "sha256": "5a6d80fb9b40d03c22f7861a93a15ecd08bb2e81bceba1718b387e94c224ca22",
+    "arms": {
+      "retain": {
+        "file": "017-retain.csv",
+        "pre_misses": 339,
+        "post_misses": 323,
+        "bins": [
+          70,
+          34,
+          26,
+          37,
+          29,
+          34,
+          46,
+          47
+        ]
+      },
+      "reset": {
+        "file": "017-reset.csv",
+        "pre_misses": 339,
+        "post_misses": 323,
+        "bins": [
+          70,
+          34,
+          26,
+          37,
+          29,
+          34,
+          46,
+          47
+        ]
+      },
+      "lru": {
+        "file": "017-lru.csv",
+        "pre_misses": 340,
+        "post_misses": 323,
+        "bins": [
+          70,
+          34,
+          26,
+          37,
+          29,
+          34,
+          46,
+          47
+        ]
+      }
+    }
+  },
+  {
+    "id": 18,
+    "initial": 64,
+    "final": 128,
+    "direction": "grow",
+    "family": "replace-hotset",
+    "seed": 641101,
+    "file": "traces/018.txt",
+    "sha256": "fb870340e37e23b3fc820c494ffb28bfda8dce0c4ddef61345488e494e39dcf6",
+    "arms": {
+      "retain": {
+        "file": "018-retain.csv",
+        "pre_misses": 319,
+        "post_misses": 324,
+        "bins": [
+          70,
+          34,
+          26,
+          42,
+          42,
+          45,
+          37,
+          28
+        ]
+      },
+      "reset": {
+        "file": "018-reset.csv",
+        "pre_misses": 319,
+        "post_misses": 323,
+        "bins": [
+          70,
+          33,
+          26,
+          42,
+          42,
+          45,
+          37,
+          28
+        ]
+      },
+      "lru": {
+        "file": "018-lru.csv",
+        "pre_misses": 325,
+        "post_misses": 323,
+        "bins": [
+          70,
+          33,
+          26,
+          42,
+          42,
+          45,
+          37,
+          28
+        ]
+      }
+    }
+  },
+  {
+    "id": 19,
+    "initial": 64,
+    "final": 128,
+    "direction": "grow",
+    "family": "replace-hotset",
+    "seed": 641102,
+    "file": "traces/019.txt",
+    "sha256": "74f86289c79e9143f5558186dac8ac5545ddc6a2ec9591221b514e9402e511ec",
+    "arms": {
+      "retain": {
+        "file": "019-retain.csv",
+        "pre_misses": 347,
+        "post_misses": 340,
+        "bins": [
+          63,
+          37,
+          40,
+          43,
+          38,
+          37,
+          43,
+          39
+        ]
+      },
+      "reset": {
+        "file": "019-reset.csv",
+        "pre_misses": 347,
+        "post_misses": 339,
+        "bins": [
+          63,
+          36,
+          40,
+          43,
+          38,
+          37,
+          43,
+          39
+        ]
+      },
+      "lru": {
+        "file": "019-lru.csv",
+        "pre_misses": 357,
+        "post_misses": 339,
+        "bins": [
+          63,
+          36,
+          40,
+          43,
+          38,
+          37,
+          43,
+          39
+        ]
+      }
+    }
+  },
+  {
+    "id": 20,
+    "initial": 64,
+    "final": 128,
+    "direction": "grow",
+    "family": "replace-hotset",
+    "seed": 641103,
+    "file": "traces/020.txt",
+    "sha256": "f9945dcd38de62251e2e9aa56906cb6a8a92f585b86c181fa47e2b8efeedd8f0",
+    "arms": {
+      "retain": {
+        "file": "020-retain.csv",
+        "pre_misses": 338,
+        "post_misses": 315,
+        "bins": [
+          61,
+          42,
+          37,
+          32,
+          37,
+          35,
+          32,
+          39
+        ]
+      },
+      "reset": {
+        "file": "020-reset.csv",
+        "pre_misses": 338,
+        "post_misses": 314,
+        "bins": [
+          61,
+          41,
+          37,
+          32,
+          37,
+          35,
+          32,
+          39
+        ]
+      },
+      "lru": {
+        "file": "020-lru.csv",
+        "pre_misses": 343,
+        "post_misses": 314,
+        "bins": [
+          61,
+          41,
+          37,
+          32,
+          37,
+          35,
+          32,
+          39
+        ]
+      }
+    }
+  },
+  {
+    "id": 21,
+    "initial": 64,
+    "final": 128,
+    "direction": "grow",
+    "family": "scan-burst",
+    "seed": 641200,
+    "file": "traces/021.txt",
+    "sha256": "1058aaef317533e6d32c67910dcb051e3db4672ee92fbc8a391b419ad47ec366",
+    "arms": {
+      "retain": {
+        "file": "021-retain.csv",
+        "pre_misses": 326,
+        "post_misses": 725,
+        "bins": [
+          256,
+          256,
+          36,
+          33,
+          29,
+          46,
+          37,
+          32
+        ]
+      },
+      "reset": {
+        "file": "021-reset.csv",
+        "pre_misses": 326,
+        "post_misses": 772,
+        "bins": [
+          256,
+          256,
+          83,
+          33,
+          29,
+          46,
+          37,
+          32
+        ]
+      },
+      "lru": {
+        "file": "021-lru.csv",
+        "pre_misses": 334,
+        "post_misses": 757,
+        "bins": [
+          256,
+          256,
+          68,
+          33,
+          29,
+          46,
+          37,
+          32
+        ]
+      }
+    }
+  },
+  {
+    "id": 22,
+    "initial": 64,
+    "final": 128,
+    "direction": "grow",
+    "family": "scan-burst",
+    "seed": 641201,
+    "file": "traces/022.txt",
+    "sha256": "41f0c7d808201822470d2ef013d1f17f37680593c0737fe3c9fabe164d059efe",
+    "arms": {
+      "retain": {
+        "file": "022-retain.csv",
+        "pre_misses": 373,
+        "post_misses": 734,
+        "bins": [
+          256,
+          256,
+          35,
+          38,
+          45,
+          31,
+          36,
+          37
+        ]
+      },
+      "reset": {
+        "file": "022-reset.csv",
+        "pre_misses": 373,
+        "post_misses": 778,
+        "bins": [
+          256,
+          256,
+          78,
+          39,
+          45,
+          31,
+          36,
+          37
+        ]
+      },
+      "lru": {
+        "file": "022-lru.csv",
+        "pre_misses": 385,
+        "post_misses": 766,
+        "bins": [
+          256,
+          256,
+          67,
+          38,
+          45,
+          31,
+          36,
+          37
+        ]
+      }
+    }
+  },
+  {
+    "id": 23,
+    "initial": 64,
+    "final": 128,
+    "direction": "grow",
+    "family": "scan-burst",
+    "seed": 641202,
+    "file": "traces/023.txt",
+    "sha256": "89aef9bb2d7eee50a618db2e1f42d25723b1951fbee98e69f095886dd16e56eb",
+    "arms": {
+      "retain": {
+        "file": "023-retain.csv",
+        "pre_misses": 309,
+        "post_misses": 753,
+        "bins": [
+          256,
+          256,
+          44,
+          27,
+          32,
+          46,
+          41,
+          51
+        ]
+      },
+      "reset": {
+        "file": "023-reset.csv",
+        "pre_misses": 309,
+        "post_misses": 798,
+        "bins": [
+          256,
+          256,
+          89,
+          27,
+          32,
+          46,
+          41,
+          51
+        ]
+      },
+      "lru": {
+        "file": "023-lru.csv",
+        "pre_misses": 311,
+        "post_misses": 785,
+        "bins": [
+          256,
+          256,
+          76,
+          27,
+          32,
+          46,
+          41,
+          51
+        ]
+      }
+    }
+  },
+  {
+    "id": 24,
+    "initial": 64,
+    "final": 128,
+    "direction": "grow",
+    "family": "scan-burst",
+    "seed": 641203,
+    "file": "traces/024.txt",
+    "sha256": "a84bc56afa5b83259843f61456ef1d63e34aa4176a483c361eeb111842844e7c",
+    "arms": {
+      "retain": {
+        "file": "024-retain.csv",
+        "pre_misses": 329,
+        "post_misses": 710,
+        "bins": [
+          256,
+          256,
+          31,
+          35,
+          37,
+          37,
+          22,
+          36
+        ]
+      },
+      "reset": {
+        "file": "024-reset.csv",
+        "pre_misses": 329,
+        "post_misses": 760,
+        "bins": [
+          256,
+          256,
+          81,
+          35,
+          37,
+          37,
+          22,
+          36
+        ]
+      },
+      "lru": {
+        "file": "024-lru.csv",
+        "pre_misses": 331,
+        "post_misses": 742,
+        "bins": [
+          256,
+          256,
+          63,
+          35,
+          37,
+          37,
+          22,
+          36
+        ]
+      }
+    }
+  },
+  {
+    "id": 25,
+    "initial": 128,
+    "final": 64,
+    "direction": "shrink",
+    "family": "stable",
+    "seed": 1280000,
+    "file": "traces/025.txt",
+    "sha256": "fc2ba05f8c40c1978f0d121bb4ff9c296c676784740dffe8c06b2644cae2dafa",
+    "arms": {
+      "retain": {
+        "file": "025-retain.csv",
+        "pre_misses": 377,
+        "post_misses": 411,
+        "bins": [
+          53,
+          60,
+          39,
+          54,
+          39,
+          57,
+          57,
+          52
+        ]
+      },
+      "reset": {
+        "file": "025-reset.csv",
+        "pre_misses": 377,
+        "post_misses": 481,
+        "bins": [
+          109,
+          64,
+          41,
+          57,
+          40,
+          58,
+          60,
+          52
+        ]
+      },
+      "lru": {
+        "file": "025-lru.csv",
+        "pre_misses": 381,
+        "post_misses": 660,
+        "bins": [
+          87,
+          94,
+          64,
+          87,
+          65,
+          93,
+          92,
+          78
+        ]
+      }
+    }
+  },
+  {
+    "id": 26,
+    "initial": 128,
+    "final": 64,
+    "direction": "shrink",
+    "family": "stable",
+    "seed": 1280001,
+    "file": "traces/026.txt",
+    "sha256": "6c10f6068d32a066e1959fba06b62646d62397d892dda046daf2ee5c3c4916f7",
+    "arms": {
+      "retain": {
+        "file": "026-retain.csv",
+        "pre_misses": 395,
+        "post_misses": 451,
+        "bins": [
+          60,
+          57,
+          51,
+          56,
+          52,
+          64,
+          52,
+          59
+        ]
+      },
+      "reset": {
+        "file": "026-reset.csv",
+        "pre_misses": 395,
+        "post_misses": 516,
+        "bins": [
+          127,
+          61,
+          48,
+          59,
+          53,
+          61,
+          52,
+          55
+        ]
+      },
+      "lru": {
+        "file": "026-lru.csv",
+        "pre_misses": 400,
+        "post_misses": 756,
+        "bins": [
+          120,
+          100,
+          80,
+          104,
+          75,
+          100,
+          90,
+          87
+        ]
+      }
+    }
+  },
+  {
+    "id": 27,
+    "initial": 128,
+    "final": 64,
+    "direction": "shrink",
+    "family": "stable",
+    "seed": 1280002,
+    "file": "traces/027.txt",
+    "sha256": "51b79cd7d7c3100958fb9d677a6646c91c33cde8c1757a72744106afb53b8bad",
+    "arms": {
+      "retain": {
+        "file": "027-retain.csv",
+        "pre_misses": 375,
+        "post_misses": 438,
+        "bins": [
+          49,
+          46,
+          57,
+          61,
+          55,
+          58,
+          55,
+          57
+        ]
+      },
+      "reset": {
+        "file": "027-reset.csv",
+        "pre_misses": 375,
+        "post_misses": 503,
+        "bins": [
+          110,
+          46,
+          59,
+          64,
+          56,
+          58,
+          54,
+          56
+        ]
+      },
+      "lru": {
+        "file": "027-lru.csv",
+        "pre_misses": 379,
+        "post_misses": 741,
+        "bins": [
+          91,
+          79,
+          90,
+          100,
+          96,
+          93,
+          98,
+          94
+        ]
+      }
+    }
+  },
+  {
+    "id": 28,
+    "initial": 128,
+    "final": 64,
+    "direction": "shrink",
+    "family": "stable",
+    "seed": 1280003,
+    "file": "traces/028.txt",
+    "sha256": "7aa5513078ea8896626afe4be38b5341e1bf65e6c48648b10371eb47d80ecde3",
+    "arms": {
+      "retain": {
+        "file": "028-retain.csv",
+        "pre_misses": 403,
+        "post_misses": 412,
+        "bins": [
+          50,
+          42,
+          54,
+          64,
+          47,
+          49,
+          48,
+          58
+        ]
+      },
+      "reset": {
+        "file": "028-reset.csv",
+        "pre_misses": 403,
+        "post_misses": 458,
+        "bins": [
+          102,
+          45,
+          54,
+          67,
+          45,
+          46,
+          47,
+          52
+        ]
+      },
+      "lru": {
+        "file": "028-lru.csv",
+        "pre_misses": 409,
+        "post_misses": 685,
+        "bins": [
+          79,
+          69,
+          79,
+          114,
+          80,
+          84,
+          84,
+          96
+        ]
+      }
+    }
+  },
+  {
+    "id": 29,
+    "initial": 128,
+    "final": 64,
+    "direction": "shrink",
+    "family": "replace-hotset",
+    "seed": 1280100,
+    "file": "traces/029.txt",
+    "sha256": "143cef9246864686ac068e73728809b5b14223a360b3d6774fae5e00424290b2",
+    "arms": {
+      "retain": {
+        "file": "029-retain.csv",
+        "pre_misses": 364,
+        "post_misses": 572,
+        "bins": [
+          161,
+          57,
+          56,
+          53,
+          55,
+          66,
+          60,
+          64
+        ]
+      },
+      "reset": {
+        "file": "029-reset.csv",
+        "pre_misses": 364,
+        "post_misses": 541,
+        "bins": [
+          130,
+          58,
+          55,
+          51,
+          53,
+          67,
+          67,
+          60
+        ]
+      },
+      "lru": {
+        "file": "029-lru.csv",
+        "pre_misses": 366,
+        "post_misses": 833,
+        "bins": [
+          138,
+          97,
+          101,
+          92,
+          100,
+          107,
+          103,
+          95
+        ]
+      }
+    }
+  },
+  {
+    "id": 30,
+    "initial": 128,
+    "final": 64,
+    "direction": "shrink",
+    "family": "replace-hotset",
+    "seed": 1280101,
+    "file": "traces/030.txt",
+    "sha256": "794c03abc552458857a2d6829938652b6a6eca030e54dd505bb38d10d835379f",
+    "arms": {
+      "retain": {
+        "file": "030-retain.csv",
+        "pre_misses": 365,
+        "post_misses": 514,
+        "bins": [
+          136,
+          61,
+          62,
+          57,
+          53,
+          48,
+          52,
+          45
+        ]
+      },
+      "reset": {
+        "file": "030-reset.csv",
+        "pre_misses": 365,
+        "post_misses": 493,
+        "bins": [
+          107,
+          59,
+          63,
+          63,
+          52,
+          46,
+          56,
+          47
+        ]
+      },
+      "lru": {
+        "file": "030-lru.csv",
+        "pre_misses": 370,
+        "post_misses": 771,
+        "bins": [
+          111,
+          103,
+          99,
+          93,
+          90,
+          87,
+          96,
+          92
+        ]
+      }
+    }
+  },
+  {
+    "id": 31,
+    "initial": 128,
+    "final": 64,
+    "direction": "shrink",
+    "family": "replace-hotset",
+    "seed": 1280102,
+    "file": "traces/031.txt",
+    "sha256": "8e4a0f37983e0ce667a60d86173fd224a550308ee6317b2e418f9e52f72df662",
+    "arms": {
+      "retain": {
+        "file": "031-retain.csv",
+        "pre_misses": 335,
+        "post_misses": 547,
+        "bins": [
+          148,
+          57,
+          60,
+          54,
+          52,
+          59,
+          60,
+          57
+        ]
+      },
+      "reset": {
+        "file": "031-reset.csv",
+        "pre_misses": 335,
+        "post_misses": 519,
+        "bins": [
+          114,
+          56,
+          57,
+          57,
+          53,
+          53,
+          69,
+          60
+        ]
+      },
+      "lru": {
+        "file": "031-lru.csv",
+        "pre_misses": 339,
+        "post_misses": 819,
+        "bins": [
+          123,
+          91,
+          98,
+          104,
+          92,
+          99,
+          111,
+          101
+        ]
+      }
+    }
+  },
+  {
+    "id": 32,
+    "initial": 128,
+    "final": 64,
+    "direction": "shrink",
+    "family": "replace-hotset",
+    "seed": 1280103,
+    "file": "traces/032.txt",
+    "sha256": "0c50c2c57d6713e8f93645f34c6997b1a366edcb233e529978790393b4c58693",
+    "arms": {
+      "retain": {
+        "file": "032-retain.csv",
+        "pre_misses": 384,
+        "post_misses": 530,
+        "bins": [
+          138,
+          70,
+          52,
+          42,
+          52,
+          63,
+          58,
+          55
+        ]
+      },
+      "reset": {
+        "file": "032-reset.csv",
+        "pre_misses": 384,
+        "post_misses": 487,
+        "bins": [
+          102,
+          67,
+          50,
+          40,
+          52,
+          61,
+          57,
+          58
+        ]
+      },
+      "lru": {
+        "file": "032-lru.csv",
+        "pre_misses": 389,
+        "post_misses": 744,
+        "bins": [
+          106,
+          98,
+          88,
+          82,
+          87,
+          103,
+          88,
+          92
+        ]
+      }
+    }
+  },
+  {
+    "id": 33,
+    "initial": 128,
+    "final": 64,
+    "direction": "shrink",
+    "family": "scan-burst",
+    "seed": 1280200,
+    "file": "traces/033.txt",
+    "sha256": "cb4f684694b836a273c8d58c774f31adb9b5eb2a37672ab0524fe688c670a6af",
+    "arms": {
+      "retain": {
+        "file": "033-retain.csv",
+        "pre_misses": 384,
+        "post_misses": 844,
+        "bins": [
+          256,
+          256,
+          53,
+          61,
+          57,
+          63,
+          57,
+          41
+        ]
+      },
+      "reset": {
+        "file": "033-reset.csv",
+        "pre_misses": 384,
+        "post_misses": 930,
+        "bins": [
+          256,
+          256,
+          140,
+          61,
+          58,
+          63,
+          56,
+          40
+        ]
+      },
+      "lru": {
+        "file": "033-lru.csv",
+        "pre_misses": 389,
+        "post_misses": 1107,
+        "bins": [
+          256,
+          256,
+          114,
+          99,
+          95,
+          111,
+          97,
+          79
+        ]
+      }
+    }
+  },
+  {
+    "id": 34,
+    "initial": 128,
+    "final": 64,
+    "direction": "shrink",
+    "family": "scan-burst",
+    "seed": 1280201,
+    "file": "traces/034.txt",
+    "sha256": "aa3c204d779cff3934d5951b347d472e4c38c7f7b61230429c31780f11ad0f89",
+    "arms": {
+      "retain": {
+        "file": "034-retain.csv",
+        "pre_misses": 398,
+        "post_misses": 835,
+        "bins": [
+          256,
+          256,
+          51,
+          52,
+          55,
+          46,
+          67,
+          52
+        ]
+      },
+      "reset": {
+        "file": "034-reset.csv",
+        "pre_misses": 398,
+        "post_misses": 921,
+        "bins": [
+          256,
+          256,
+          134,
+          55,
+          58,
+          47,
+          66,
+          49
+        ]
+      },
+      "lru": {
+        "file": "034-lru.csv",
+        "pre_misses": 406,
+        "post_misses": 1068,
+        "bins": [
+          256,
+          256,
+          111,
+          90,
+          91,
+          85,
+          101,
+          78
+        ]
+      }
+    }
+  },
+  {
+    "id": 35,
+    "initial": 128,
+    "final": 64,
+    "direction": "shrink",
+    "family": "scan-burst",
+    "seed": 1280202,
+    "file": "traces/035.txt",
+    "sha256": "f070b80920d394653c4e8f7a86e3727cf1784ea053885399e4a69f904296f80a",
+    "arms": {
+      "retain": {
+        "file": "035-retain.csv",
+        "pre_misses": 339,
+        "post_misses": 861,
+        "bins": [
+          256,
+          256,
+          52,
+          67,
+          55,
+          56,
+          67,
+          52
+        ]
+      },
+      "reset": {
+        "file": "035-reset.csv",
+        "pre_misses": 339,
+        "post_misses": 966,
+        "bins": [
+          256,
+          256,
+          147,
+          70,
+          55,
+          64,
+          63,
+          55
+        ]
+      },
+      "lru": {
+        "file": "035-lru.csv",
+        "pre_misses": 340,
+        "post_misses": 1139,
+        "bins": [
+          256,
+          256,
+          120,
+          103,
+          86,
+          114,
+          108,
+          96
+        ]
+      }
+    }
+  },
+  {
+    "id": 36,
+    "initial": 128,
+    "final": 64,
+    "direction": "shrink",
+    "family": "scan-burst",
+    "seed": 1280203,
+    "file": "traces/036.txt",
+    "sha256": "89882059d9ed1a4606e8fe1edaeaff96bb8cef9588462b8db3565d949e7916ed",
+    "arms": {
+      "retain": {
+        "file": "036-retain.csv",
+        "pre_misses": 387,
+        "post_misses": 805,
+        "bins": [
+          256,
+          256,
+          51,
+          50,
+          44,
+          41,
+          58,
+          49
+        ]
+      },
+      "reset": {
+        "file": "036-reset.csv",
+        "pre_misses": 387,
+        "post_misses": 906,
+        "bins": [
+          256,
+          256,
+          141,
+          62,
+          42,
+          46,
+          56,
+          47
+        ]
+      },
+      "lru": {
+        "file": "036-lru.csv",
+        "pre_misses": 396,
+        "post_misses": 1055,
+        "bins": [
+          256,
+          256,
+          113,
+          86,
+          80,
+          70,
+          99,
+          95
+        ]
+      }
+    }
+  },
+  {
+    "id": 37,
+    "initial": 128,
+    "final": 256,
+    "direction": "grow",
+    "family": "stable",
+    "seed": 1281000,
+    "file": "traces/037.txt",
+    "sha256": "31c7361a5da1781cb5fc15c771f18300b5d9121e2dd16def0790b1f970103cda",
+    "arms": {
+      "retain": {
+        "file": "037-retain.csv",
+        "pre_misses": 355,
+        "post_misses": 291,
+        "bins": [
+          31,
+          32,
+          45,
+          36,
+          38,
+          27,
+          41,
+          41
+        ]
+      },
+      "reset": {
+        "file": "037-reset.csv",
+        "pre_misses": 355,
+        "post_misses": 355,
+        "bins": [
+          90,
+          35,
+          47,
+          36,
+          38,
+          27,
+          41,
+          41
+        ]
+      },
+      "lru": {
+        "file": "037-lru.csv",
+        "pre_misses": 356,
+        "post_misses": 291,
+        "bins": [
+          31,
+          32,
+          45,
+          36,
+          38,
+          27,
+          41,
+          41
+        ]
+      }
+    }
+  },
+  {
+    "id": 38,
+    "initial": 128,
+    "final": 256,
+    "direction": "grow",
+    "family": "stable",
+    "seed": 1281001,
+    "file": "traces/038.txt",
+    "sha256": "0e5fee1ae3a157be7130d9b1be3ad7344c6d926f023d06b2230600f30ff563e6",
+    "arms": {
+      "retain": {
+        "file": "038-retain.csv",
+        "pre_misses": 374,
+        "post_misses": 340,
+        "bins": [
+          39,
+          44,
+          40,
+          44,
+          51,
+          42,
+          41,
+          39
+        ]
+      },
+      "reset": {
+        "file": "038-reset.csv",
+        "pre_misses": 374,
+        "post_misses": 404,
+        "bins": [
+          99,
+          48,
+          40,
+          44,
+          51,
+          42,
+          41,
+          39
+        ]
+      },
+      "lru": {
+        "file": "038-lru.csv",
+        "pre_misses": 378,
+        "post_misses": 340,
+        "bins": [
+          39,
+          44,
+          40,
+          44,
+          51,
+          42,
+          41,
+          39
+        ]
+      }
+    }
+  },
+  {
+    "id": 39,
+    "initial": 128,
+    "final": 256,
+    "direction": "grow",
+    "family": "stable",
+    "seed": 1281002,
+    "file": "traces/039.txt",
+    "sha256": "1bd23ecf351ff3883c86ffba480e5bbe0f0781a426dbc6cadc8d3ac3cbe7df81",
+    "arms": {
+      "retain": {
+        "file": "039-retain.csv",
+        "pre_misses": 376,
+        "post_misses": 313,
+        "bins": [
+          43,
+          34,
+          31,
+          38,
+          43,
+          47,
+          44,
+          33
+        ]
+      },
+      "reset": {
+        "file": "039-reset.csv",
+        "pre_misses": 376,
+        "post_misses": 377,
+        "bins": [
+          106,
+          35,
+          31,
+          38,
+          43,
+          47,
+          44,
+          33
+        ]
+      },
+      "lru": {
+        "file": "039-lru.csv",
+        "pre_misses": 381,
+        "post_misses": 313,
+        "bins": [
+          43,
+          34,
+          31,
+          38,
+          43,
+          47,
+          44,
+          33
+        ]
+      }
+    }
+  },
+  {
+    "id": 40,
+    "initial": 128,
+    "final": 256,
+    "direction": "grow",
+    "family": "stable",
+    "seed": 1281003,
+    "file": "traces/040.txt",
+    "sha256": "9a7375805a26558895980bceda28b86cfae64fd2be592a84c103385852773ebc",
+    "arms": {
+      "retain": {
+        "file": "040-retain.csv",
+        "pre_misses": 362,
+        "post_misses": 323,
+        "bins": [
+          43,
+          44,
+          43,
+          45,
+          31,
+          34,
+          44,
+          39
+        ]
+      },
+      "reset": {
+        "file": "040-reset.csv",
+        "pre_misses": 362,
+        "post_misses": 387,
+        "bins": [
+          105,
+          46,
+          43,
+          45,
+          31,
+          34,
+          44,
+          39
+        ]
+      },
+      "lru": {
+        "file": "040-lru.csv",
+        "pre_misses": 364,
+        "post_misses": 323,
+        "bins": [
+          43,
+          44,
+          43,
+          45,
+          31,
+          34,
+          44,
+          39
+        ]
+      }
+    }
+  },
+  {
+    "id": 41,
+    "initial": 128,
+    "final": 256,
+    "direction": "grow",
+    "family": "replace-hotset",
+    "seed": 1281100,
+    "file": "traces/041.txt",
+    "sha256": "ce887aeec64c6f0eac2928337996f63b484e3bf96c1d22d02953c7e67d5c4815",
+    "arms": {
+      "retain": {
+        "file": "041-retain.csv",
+        "pre_misses": 359,
+        "post_misses": 348,
+        "bins": [
+          103,
+          34,
+          38,
+          36,
+          33,
+          31,
+          32,
+          41
+        ]
+      },
+      "reset": {
+        "file": "041-reset.csv",
+        "pre_misses": 359,
+        "post_misses": 347,
+        "bins": [
+          103,
+          34,
+          37,
+          36,
+          33,
+          31,
+          32,
+          41
+        ]
+      },
+      "lru": {
+        "file": "041-lru.csv",
+        "pre_misses": 365,
+        "post_misses": 347,
+        "bins": [
+          103,
+          34,
+          37,
+          36,
+          33,
+          31,
+          32,
+          41
+        ]
+      }
+    }
+  },
+  {
+    "id": 42,
+    "initial": 128,
+    "final": 256,
+    "direction": "grow",
+    "family": "replace-hotset",
+    "seed": 1281101,
+    "file": "traces/042.txt",
+    "sha256": "be260d4a3d9d31bc543c0036656128dfa4084269600e8644bfc9f12fe7418cfb",
+    "arms": {
+      "retain": {
+        "file": "042-retain.csv",
+        "pre_misses": 345,
+        "post_misses": 377,
+        "bins": [
+          110,
+          33,
+          46,
+          40,
+          42,
+          36,
+          40,
+          30
+        ]
+      },
+      "reset": {
+        "file": "042-reset.csv",
+        "pre_misses": 345,
+        "post_misses": 375,
+        "bins": [
+          110,
+          33,
+          44,
+          40,
+          42,
+          36,
+          40,
+          30
+        ]
+      },
+      "lru": {
+        "file": "042-lru.csv",
+        "pre_misses": 348,
+        "post_misses": 375,
+        "bins": [
+          110,
+          33,
+          44,
+          40,
+          42,
+          36,
+          40,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "id": 43,
+    "initial": 128,
+    "final": 256,
+    "direction": "grow",
+    "family": "replace-hotset",
+    "seed": 1281102,
+    "file": "traces/043.txt",
+    "sha256": "9e3a2271b4414c31f34958c4b25eefb4c976db1b3a4890d2dee4542078666ed0",
+    "arms": {
+      "retain": {
+        "file": "043-retain.csv",
+        "pre_misses": 368,
+        "post_misses": 378,
+        "bins": [
+          105,
+          42,
+          51,
+          39,
+          32,
+          30,
+          41,
+          38
+        ]
+      },
+      "reset": {
+        "file": "043-reset.csv",
+        "pre_misses": 368,
+        "post_misses": 374,
+        "bins": [
+          105,
+          42,
+          47,
+          39,
+          32,
+          30,
+          41,
+          38
+        ]
+      },
+      "lru": {
+        "file": "043-lru.csv",
+        "pre_misses": 379,
+        "post_misses": 374,
+        "bins": [
+          105,
+          42,
+          47,
+          39,
+          32,
+          30,
+          41,
+          38
+        ]
+      }
+    }
+  },
+  {
+    "id": 44,
+    "initial": 128,
+    "final": 256,
+    "direction": "grow",
+    "family": "replace-hotset",
+    "seed": 1281103,
+    "file": "traces/044.txt",
+    "sha256": "3271a3a302d64db7279e0dea25461b8aa81940e332a84cf9df2959b588667824",
+    "arms": {
+      "retain": {
+        "file": "044-retain.csv",
+        "pre_misses": 351,
+        "post_misses": 387,
+        "bins": [
+          104,
+          44,
+          39,
+          44,
+          44,
+          32,
+          40,
+          40
+        ]
+      },
+      "reset": {
+        "file": "044-reset.csv",
+        "pre_misses": 351,
+        "post_misses": 383,
+        "bins": [
+          104,
+          43,
+          36,
+          44,
+          44,
+          32,
+          40,
+          40
+        ]
+      },
+      "lru": {
+        "file": "044-lru.csv",
+        "pre_misses": 354,
+        "post_misses": 383,
+        "bins": [
+          104,
+          43,
+          36,
+          44,
+          44,
+          32,
+          40,
+          40
+        ]
+      }
+    }
+  },
+  {
+    "id": 45,
+    "initial": 128,
+    "final": 256,
+    "direction": "grow",
+    "family": "scan-burst",
+    "seed": 1281200,
+    "file": "traces/045.txt",
+    "sha256": "41c966df54719901e32317fb81182760bece4adfdfd35f4ff9194aea502c0a45",
+    "arms": {
+      "retain": {
+        "file": "045-retain.csv",
+        "pre_misses": 373,
+        "post_misses": 751,
+        "bins": [
+          256,
+          256,
+          30,
+          41,
+          39,
+          39,
+          45,
+          45
+        ]
+      },
+      "reset": {
+        "file": "045-reset.csv",
+        "pre_misses": 373,
+        "post_misses": 845,
+        "bins": [
+          256,
+          256,
+          118,
+          47,
+          39,
+          39,
+          45,
+          45
+        ]
+      },
+      "lru": {
+        "file": "045-lru.csv",
+        "pre_misses": 378,
+        "post_misses": 815,
+        "bins": [
+          256,
+          256,
+          93,
+          42,
+          39,
+          39,
+          45,
+          45
+        ]
+      }
+    }
+  },
+  {
+    "id": 46,
+    "initial": 128,
+    "final": 256,
+    "direction": "grow",
+    "family": "scan-burst",
+    "seed": 1281201,
+    "file": "traces/046.txt",
+    "sha256": "dcf7252e56c4e8f3036cf1392dc67df7910e487dde1265956ba47aee38a6a5c2",
+    "arms": {
+      "retain": {
+        "file": "046-retain.csv",
+        "pre_misses": 384,
+        "post_misses": 767,
+        "bins": [
+          256,
+          256,
+          38,
+          41,
+          44,
+          46,
+          37,
+          49
+        ]
+      },
+      "reset": {
+        "file": "046-reset.csv",
+        "pre_misses": 384,
+        "post_misses": 857,
+        "bins": [
+          256,
+          256,
+          121,
+          48,
+          44,
+          46,
+          37,
+          49
+        ]
+      },
+      "lru": {
+        "file": "046-lru.csv",
+        "pre_misses": 394,
+        "post_misses": 831,
+        "bins": [
+          256,
+          256,
+          100,
+          43,
+          44,
+          46,
+          37,
+          49
+        ]
+      }
+    }
+  },
+  {
+    "id": 47,
+    "initial": 128,
+    "final": 256,
+    "direction": "grow",
+    "family": "scan-burst",
+    "seed": 1281202,
+    "file": "traces/047.txt",
+    "sha256": "e37a0c638db222446a26b675d62301f7a45cb77b1cc80d734ec19d0cdc138266",
+    "arms": {
+      "retain": {
+        "file": "047-retain.csv",
+        "pre_misses": 365,
+        "post_misses": 742,
+        "bins": [
+          256,
+          256,
+          34,
+          42,
+          43,
+          39,
+          33,
+          39
+        ]
+      },
+      "reset": {
+        "file": "047-reset.csv",
+        "pre_misses": 365,
+        "post_misses": 839,
+        "bins": [
+          256,
+          256,
+          120,
+          52,
+          44,
+          39,
+          33,
+          39
+        ]
+      },
+      "lru": {
+        "file": "047-lru.csv",
+        "pre_misses": 373,
+        "post_misses": 806,
+        "bins": [
+          256,
+          256,
+          96,
+          43,
+          44,
+          39,
+          33,
+          39
+        ]
+      }
+    }
+  },
+  {
+    "id": 48,
+    "initial": 128,
+    "final": 256,
+    "direction": "grow",
+    "family": "scan-burst",
+    "seed": 1281203,
+    "file": "traces/048.txt",
+    "sha256": "35adba99b62bf62baa6cbf2413b068dd9a52a4833de4f77b161b91a5fa1e43cd",
+    "arms": {
+      "retain": {
+        "file": "048-retain.csv",
+        "pre_misses": 356,
+        "post_misses": 711,
+        "bins": [
+          256,
+          256,
+          30,
+          28,
+          40,
+          30,
+          38,
+          33
+        ]
+      },
+      "reset": {
+        "file": "048-reset.csv",
+        "pre_misses": 356,
+        "post_misses": 810,
+        "bins": [
+          256,
+          256,
+          123,
+          34,
+          40,
+          30,
+          38,
+          33
+        ]
+      },
+      "lru": {
+        "file": "048-lru.csv",
+        "pre_misses": 364,
+        "post_misses": 775,
+        "bins": [
+          256,
+          256,
+          93,
+          29,
+          40,
+          30,
+          38,
+          33
+        ]
+      }
+    }
+  }
+]

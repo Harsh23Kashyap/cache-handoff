@@ -1,0 +1,16 @@
+{
+  "cases": 48,
+  "native_events": 589824,
+  "retain_vs_reset": {
+    "wins": 32,
+    "ties": 1,
+    "losses": 15,
+    "total_miss_change": -1675,
+    "mean_miss_change": -34.895833333333336
+  },
+  "total_post_misses": {
+    "retain": 25427,
+    "reset": 27102,
+    "lru": 32145
+  }
+}
