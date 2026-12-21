@@ -73,7 +73,7 @@ button[aria-pressed="true"] {
 }
 button:disabled {
   opacity: 0.6;
-  cursor: wait;
+  cursor: default;
 }
 button:focus-visible,
 a:focus-visible,
@@ -347,10 +347,11 @@ h1 {
 #plot {
   width: 100%;
   display: block;
-  max-height: 360px;
+  max-height: none;
+  min-width: 0;
 }
 #plot text {
-  font-size: 15px;
+  font-size: 14px;
   fill: var(--muted);
 }
 #plot .grid {
@@ -531,15 +532,6 @@ input[type="range"] {
 .chart-scroll {
   overflow-x: auto;
 }
-#plot text {
-  font-size: 18px;
-}
-@media (max-width: 550px) {
-  #plot {
-    min-width: 700px;
-    max-height: none;
-  }
-}
 
 body.dark #plot [data-arm="retain"] {
   stroke: #b8cbea;
@@ -558,4 +550,77 @@ body.dark .reset::before {
 }
 body.dark .lru::before {
   background: #c1cfb6;
+}
+
+.numeric-scroll {
+  overflow-x: auto;
+}
+.numeric-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.numeric-scroll th,
+.numeric-scroll td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.numeric-scroll caption {
+  text-align: left;
+  margin-bottom: 12px;
+}
+button,
+select {
+  border-color: var(--muted);
+}
+summary {
+  min-height: 44px;
+}
+
+.reset::before {
+  height: 0;
+  background: none;
+  border-top: 3px dashed #ae6450;
+}
+.lru::before {
+  height: 0;
+  background: none;
+  border-top: 3px dotted #6b7b63;
+}
+body.dark .reset::before {
+  background: none;
+  border-top-color: #efb7a3;
+}
+body.dark .lru::before {
+  background: none;
+  border-top-color: #c1cfb6;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .handoff-link {
+    animation: handoff-in 650ms ease-out both;
+  }
+}
+@keyframes handoff-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.intro-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.handoff-mark {
+  width: 48px;
+  height: 32px;
+  flex: 0 0 48px;
+}
+body.dark .handoff-mark g {
+  stroke: #b8cbea;
 }
