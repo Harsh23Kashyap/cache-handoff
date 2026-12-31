@@ -193,7 +193,7 @@ async function load(focusTarget) {
   data = undefined;
   curves = undefined;
   plotSignature = "";
-  $("retry").hidden = true;
+  if ($("retry").getAttribute("aria-disabled") !== "true") $("retry").hidden = true;
   $("status").textContent = "Checking native event evidence…";
   try {
     const entry = index.cases[Number($("trace").value)],
@@ -246,7 +246,21 @@ $("start").onclick = () => {
   render();
 };
 $("trace").onchange = () => load($("trace"));
-$("retry").onclick = () => (index ? load($("trace")) : start($("trace")));
+$("retry").onclick = async () => {
+  const retry = $("retry");
+  if (retry.getAttribute("aria-disabled") === "true") return;
+  retry.setAttribute("aria-disabled", "true");
+  try {
+    if (index) await load();
+    else await start();
+    if (data) {
+      if (document.activeElement === retry) $("trace").focus();
+      retry.hidden = true;
+    }
+  } finally {
+    retry.removeAttribute("aria-disabled");
+  }
+};
 $("theme").onclick = () => {
   $("theme").textContent = document.body.classList.toggle("dark")
     ? "Light view"

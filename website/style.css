@@ -624,3 +624,11 @@ body.dark .lru::before {
 body.dark .handoff-mark g {
   stroke: #b8cbea;
 }
+
+@media (max-width: 600px) {
+  #trace {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+}
